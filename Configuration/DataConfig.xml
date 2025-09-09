@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Enviroment>
+    <!--Timeout-->
+    <Timeout>5</Timeout>
+
+    <!--Web-->
+    <PlatformName>Web</PlatformName>
+    <BrowserName>chrome</BrowserName>
+    <url>http://localhost:3000</url>
+
+</Enviroment>
